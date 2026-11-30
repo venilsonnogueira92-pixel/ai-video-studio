@@ -6,7 +6,7 @@ import urllib.error
 from pathlib import Path
 
 # ID da conta Cloudflare (não é o token secreto)
-ACCOUNT_ID = "73e5695bf0eb4dfe259646e361627bee"
+ACCOUNT_ID = os.getenv("CLOUDFLARE_ACCOUNT_ID")
 
 # Modelo de geração de imagens
 MODEL = "@cf/black-forest-labs/flux-1-schnell"
