@@ -1,0 +1,11 @@
+{
+  "name": "ai-video-studio-cena-teste",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cena de teste de 8 s (2D vetorial, 9:16) do AI VIDEO STUDIO com exportação MP4",
+  "scripts": {
+    "serve": "python3 -m http.server 8000",
+    "vendor": "node -e \"require('fs').copyFileSync('node_modules/mp4-muxer/build/mp4-muxer.js','vendor/mp4-muxer.js')\""
+  },
+  "dependencies": { "mp4-muxer": "5.2.1" }
+}
